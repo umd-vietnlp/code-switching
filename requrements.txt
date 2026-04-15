@@ -1,0 +1,10 @@
+sentence-transformers
+transformers
+datasets
+evaluate
+trl
+unsloth
+nltk
+vllm
+underthesea
+unbabel-comet>=2.1.0

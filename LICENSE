@@ -1,0 +1,82 @@
+**VIETMIX RESEARCH-ONLY DATA LICENSE AGREEMENT (v1.0)**
+
+This Dataset License Agreement (“Agreement”) governs the use of the VietMix test set (“Dataset”) provided by VietMix's authors (“Licensor”).
+
+By accessing, downloading, or using the Dataset, you (“User”) agree to the following terms:
+
+---
+
+**1. Grant of License**
+The Licensor grants a limited, non-exclusive, non-transferable, revocable license to use the Dataset solely for **non-commercial research purposes**.
+
+---
+
+**2. Permitted Uses**
+The Dataset may be used only for:
+
+* Benchmarking and evaluation of models
+* Academic research publications
+* Non-commercial experimentation
+
+---
+
+**3. Prohibited Uses**
+The User shall NOT:
+
+* Use the Dataset for any commercial purpose
+* Redistribute, share, sublicense, or publish the Dataset
+* Include the Dataset in any dataset collection
+* Attempt to re-identify individuals
+
+---
+
+**4. No Redistribution**
+The Dataset may not be shared or redistributed in any form.
+
+---
+
+**5. Attribution**
+Publications must cite:
+
+@inproceedings{tran-etal-2026-vietmix,
+    title = "{V}iet{M}ix: A Naturally-Occurring Parallel Corpus and Augmentation Framework for {V}ietnamese-{E}nglish Code-Mixed Machine Translation",
+    author = "Tran, Hieu  and
+      Nguyen-Le, Phuong-Anh  and
+      Nghiem, Huy  and
+      Nguyen, Quang-Nhan  and
+      Ai, Wei  and
+      Carpuat, Marine",
+    editor = "Demberg, Vera  and
+      Inui, Kentaro  and
+      Marquez, Llu{\'i}s",
+    booktitle = "Proceedings of the 19th Conference of the {E}uropean Chapter of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    month = mar,
+    year = "2026",
+    address = "Rabat, Morocco",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.eacl-long.342/",
+    doi = "10.18653/v1/2026.eacl-long.342",
+    pages = "7266--7284",
+    ISBN = "979-8-89176-380-7",
+}
+
+---
+
+**6. No Warranty**
+The Dataset is provided “as is” without warranty.
+
+---
+
+**7. Termination**
+Violation terminates access immediately. The user must delete all copies.
+
+---
+
+**8. Acceptance**
+By accessing this Dataset, you agree to these terms.
+
+---
+
+**Contact:** nlpa@umd.edu
+**Version:** v1.0
+**Dataset:** VietMix Test Set
